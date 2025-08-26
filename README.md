@@ -1,3 +1,8 @@
+<img width="877" height="185" alt="image" src="https://github.com/user-attachments/assets/016e122d-8522-499d-b5fa-cedfc91f83e8" />
+
+
+
+
 # Telegestion SP - Agricultural TeleManagement System
 
 An intelligent agricultural remote management system for monitoring and controlling pumping stations and irrigation networks.
